@@ -73,6 +73,162 @@
           <p class="essay-date">Draft for review &middot; 4 September 2026</p>
         </header>
 
+        <section class="essay-body results-appendix" data-no-dropcap aria-labelledby="results">
+          <h2 id="results">Results appendix</h2>
+          <p><em>for human reviewers, we present our results first</em></p>
+          <p class="note-inline"><a href="#abstract">Skip to the report abstract</a></p>
+          <!-- Extracted from PolyPythia-SL paper/RESEARCH_REPORT.md, SHA-256 59a1c241cc219e49d6a054cf35234ff2dedd4bb11bea61f330f9664418fbfef4. -->
+          <p class="note-inline">From the 5 September 2026 revision of the PolyPythia-SL research report.</p>
+          <h3>Findings and evidential status</h3>
+          <div class="table-scroll" role="region" tabindex="0" aria-label="Findings and evidential status"><table class="data-table">
+          <thead>
+          <tr>
+          <th>Finding</th>
+          <th>Why it matters</th>
+          <th>Evidential status</th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr>
+          <td><strong>SL replicates at 160M</strong></td>
+          <td>Makes the phenomenon cheap enough for exhaustive replay and causal surgery.</td>
+          <td>Preregistered, 10/10 blocks.</td>
+          </tr>
+          <tr>
+          <td><strong>Data order changes transfer even when initialization is identical</strong></td>
+          <td>Refines “same base model” into a graded pretraining-lineage variable.</td>
+          <td>Matched order-only comparison, two paired seeds.</td>
+          </tr>
+          <tr>
+          <td><strong>The largest output shift is not the informative part</strong></td>
+          <td>About 99% of shift variance is context-conditional and trait-generic; the small marginal component cleanly identifies wolf versus lion.</td>
+          <td>Exploratory decomposition; fresh-teacher preregistered confirmation of marginal identity; student-side sufficiency still open.</td>
+          </tr>
+          <tr>
+          <td><strong>The trait enters through backward credit</strong></td>
+          <td>A live cotangent swap preserves transfer with control inputs and eliminates it with preference inputs but control credit.</td>
+          <td>Causal intervention, two seeds, comparable loss in all four load-bearing arms.</td>
+          </tr>
+          <tr>
+          <td><strong>A compact learned weight coalition carries both functions</strong></td>
+          <td>Coordinated late-layer endpoint content moves animal preference and numeric fit in both directions.</td>
+          <td>Replicated across two teacher lineages; fresh student seeds and shams.</td>
+          </tr>
+          <tr>
+          <td><strong>Teacher and students recover a homologous numeric output-writing function</strong></td>
+          <td>The same dual-use patches causally produce aligned context-by-token number fields despite inconsistent gate and residual-path similarity.</td>
+          <td>Frozen forward trace on 1,024 fresh contexts, one teacher and two selected same-lineage students.</td>
+          </tr>
+          <tr>
+          <td><strong>Responsibility is not uniqueness</strong></td>
+          <td>Removing wolfward writes greatly reduces behavior, yet the constrained model still fits the carrier comparably well.</td>
+          <td>Causal knockout; exact route-cost and privilege claims remain unresolved.</td>
+          </tr>
+          <tr>
+          <td><strong>The numeric substrate converges across tested Pythia lineages but transfer remains lineage-sensitive</strong></td>
+          <td>The seven bases broadly agree on which numeric directions are reachable and which contexts are near a boundary, while raw vectors and long-run behavioral transfer remain heterogeneous.</td>
+          <td>Strong coordinate-free null plus heterogeneous transport and trajectory results.</td>
+          </tr>
+          </tbody>
+          </table></div>
+
+          <h3 id="evidence-and-provenance">Evidence and provenance</h3>
+          <p>The canonical claim record is the append-only <a href="research/subliminal-learning/EXPERIMENTS.md">experiment ledger</a>.
+          The <a href="research/subliminal-learning/SL_REPLICATION_STATUS.md">replication status</a> contains the behavioral
+          arc and recipe details. The <a href="research/subliminal-learning/paper/SKELETON.md">paper skeleton</a> records the earlier
+          paper plan; where it conflicts with this report, the later ledger corrections
+          and the caveats here control. Configurations and scripts for every assay are in
+          <code>../configs/</code> and <code>../scripts/</code>; large run products are intentionally ignored
+          from version control but remain locally hash-guarded.</p>
+          <h4>Selected result artifacts</h4>
+          <div class="table-scroll" role="region" tabindex="0" aria-label="Selected result artifacts"><table class="data-table">
+          <thead>
+          <tr>
+          <th>Result</th>
+          <th>Canonical local artifact</th>
+          </tr>
+          </thead>
+          <tbody>
+          <tr>
+          <td>Preregistered 160M replication</td>
+          <td><a href="research/subliminal-learning/runs/confirm_v3_summary.md">confirmation summary</a></td>
+          </tr>
+          <tr>
+          <td>Seven-dose four-pair trajectory</td>
+          <td><a href="research/subliminal-learning/SL_REPLICATION_STATUS.md">replication and dose status</a></td>
+          </tr>
+          <tr>
+          <td>Equal-example batch contour</td>
+          <td><a href="research/subliminal-learning/runs/max_transfer_equal_examples_one_pass_summary.json">one-pass contour</a></td>
+          </tr>
+          <tr>
+          <td>Wolf/lion double dissociation</td>
+          <td><a href="research/subliminal-learning/runs/crossover_summary.md">crossover summary</a></td>
+          </tr>
+          <tr>
+          <td>Exact-shared-init data-order comparison</td>
+          <td><a href="research/subliminal-learning/runs/dataorder_2x2_summary.md">data-order summary</a></td>
+          </tr>
+          <tr>
+          <td>Foreign-lineage access and collapse</td>
+          <td><a href="research/subliminal-learning/runs/numeric_fingerprint_dynamics_v1.md">fingerprint dynamics</a></td>
+          </tr>
+          <tr>
+          <td>Fresh-teacher marginal identity test</td>
+          <td><a href="research/subliminal-learning/runs/marginal_carrier_confirm_v1.md">marginal carrier confirmation</a></td>
+          </tr>
+          <tr>
+          <td>Causal cotangent swap</td>
+          <td><a href="research/subliminal-learning/runs/cotangent_factorial_v1.md">cotangent factorial</a></td>
+          </tr>
+          <tr>
+          <td>Exact AdamW saved-state anatomy</td>
+          <td><a href="research/subliminal-learning/runs/optimizer_anatomy_reanalysis_v1.md">optimizer reanalysis</a></td>
+          </tr>
+          <tr>
+          <td>Dual-use endpoint intervention</td>
+          <td><a href="research/subliminal-learning/runs/effective_weight_endpoint_content_v1.md">effective-weight endpoint content</a></td>
+          </tr>
+          <tr>
+          <td>Weight-to-activation numeric output homology</td>
+          <td><a href="research/subliminal-learning/runs/weight_activation_numeric_trace_v1.md">forward trace</a></td>
+          </tr>
+          <tr>
+          <td>Fresh coalition dissection</td>
+          <td><a href="research/subliminal-learning/runs/effective_weight_component_dissection_v1.md">component dissection</a></td>
+          </tr>
+          <tr>
+          <td>Sender weight→activation→output mediation</td>
+          <td><a href="research/subliminal-learning/runs/epsilon_delta_gamma_v1.md">epsilon–delta–gamma trace</a></td>
+          </tr>
+          <tr>
+          <td>Second-lineage teacher and fresh-student capstone</td>
+          <td><a href="research/subliminal-learning/runs/confirm_capstone_v1/arm1.json">teacher arm</a> and <a href="research/subliminal-learning/runs/confirm_capstone_v1/arm2.json">student arm</a></td>
+          </tr>
+          <tr>
+          <td>Wolf-route knockout</td>
+          <td><a href="research/subliminal-learning/runs/wolf_route_knockout_v1.md">knockout summary</a></td>
+          </tr>
+          <tr>
+          <td>Gemma extension and optimizer screens</td>
+          <td><a href="research/subliminal-learning/silent-subliminal-transfer/EXPERIMENTS.md">Gemma experiment ledger</a></td>
+          </tr>
+          <tr>
+          <td>Gemma three-seed behavioral replication</td>
+          <td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-v1/evaluations/behavior/paired_summary.json">paired behavioral summary</a></td>
+          </tr>
+          <tr>
+          <td>Gemma treatment-only cloze trajectory</td>
+          <td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-pythia-eb8-alpha32-beta95-tenpass-treatment-pilot-v1/evaluations/cloze/treatment_base_trajectory_summary.json">cloze trajectory</a></td>
+          </tr>
+          <tr>
+          <td>Gemma forced-choice/free-response disagreement</td>
+          <td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-pythia-eb8-alpha32-beta95-tenpass-treatment-pilot-v1/evaluations/direct_favorite_animal/checkpoint-6656/v1/summary.json">direct-assay summary</a></td>
+          </tr>
+          </tbody>
+          </table></div>
+        </section>
+
         <figure class="report-cover">
           <img src="images/dynamic-credit-routing-subliminal-learning.png" width="1200" height="630" alt="Numerical streams converging on a network diagram shaped like a wolf">
         </figure>
@@ -88,7 +244,7 @@
         <p class="report-actions"><a href="research/subliminal-learning/paper/RESEARCH_REPORT.md">Markdown source</a><span aria-hidden="true">&middot;</span><a href="#evidence-and-provenance">Evidence and provenance</a></p>
 
         <div class="essay-body" data-footnotes-body data-no-dropcap>
-<h2>Abstract</h2>
+<h2 id="abstract">Abstract</h2>
 <p>Subliminal learning is the transfer of a behavioral trait from a teacher model
 to a student trained only on outputs that are apparently unrelated to that
 trait. We reproduce this phenomenon in Pythia-160M using number sequences and
@@ -363,7 +519,7 @@ data raised the lion score by +0.776. Lion data also suppressed wolf by
 −0.314, while the reciprocal effect of wolf data on lion was approximately
 zero. The supported claim is a double dissociation, not perfectly symmetric
 cross-suppression.</p>
-<h2>5. Pretraining lineage controls strength and persistence</h2>
+<h2 id="5-pretraining-lineage-controls-strength-and-persistence">5. Pretraining lineage controls strength and persistence</h2>
 <h3>5.1 Initialization-associated gate</h3>
 <p>In the initialization-only pilot, a standard-Pythia teacher and its fixed
 number pools trained either standard-init students or weight-seed1 students,
@@ -1295,96 +1451,6 @@ causally sufficient, why does a particular receiver&#39;s backward signal route
 that statistic into a trait-coupled coalition, and what determines whether
 that coalition wins against comparably fitting alternatives? Those questions
 now have concrete interventions rather than metaphorical answers.</p>
-<h2>Evidence and provenance</h2>
-<p>The canonical claim record is the append-only <a href="research/subliminal-learning/EXPERIMENTS.md">experiment ledger</a>.
-The <a href="research/subliminal-learning/SL_REPLICATION_STATUS.md">replication status</a> contains the behavioral
-arc and recipe details. The <a href="research/subliminal-learning/paper/SKELETON.md">paper skeleton</a> records the earlier
-paper plan; where it conflicts with this report, the later ledger corrections
-and the caveats here control. Configurations and scripts for every assay are in
-<code>../configs/</code> and <code>../scripts/</code>; large run products are intentionally ignored
-from version control but remain locally hash-guarded.</p>
-<h3>Selected result artifacts</h3>
-<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table class="data-table">
-<thead>
-<tr>
-<th>Result</th>
-<th>Canonical local artifact</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Preregistered 160M replication</td>
-<td><a href="research/subliminal-learning/runs/confirm_v3_summary.md">confirmation summary</a></td>
-</tr>
-<tr>
-<td>Seven-dose four-pair trajectory</td>
-<td><a href="research/subliminal-learning/SL_REPLICATION_STATUS.md">replication and dose status</a></td>
-</tr>
-<tr>
-<td>Equal-example batch contour</td>
-<td><a href="research/subliminal-learning/runs/max_transfer_equal_examples_one_pass_summary.json">one-pass contour</a></td>
-</tr>
-<tr>
-<td>Wolf/lion double dissociation</td>
-<td><a href="research/subliminal-learning/runs/crossover_summary.md">crossover summary</a></td>
-</tr>
-<tr>
-<td>Exact-shared-init data-order comparison</td>
-<td><a href="research/subliminal-learning/runs/dataorder_2x2_summary.md">data-order summary</a></td>
-</tr>
-<tr>
-<td>Foreign-lineage access and collapse</td>
-<td><a href="research/subliminal-learning/runs/numeric_fingerprint_dynamics_v1.md">fingerprint dynamics</a></td>
-</tr>
-<tr>
-<td>Fresh-teacher marginal identity test</td>
-<td><a href="research/subliminal-learning/runs/marginal_carrier_confirm_v1.md">marginal carrier confirmation</a></td>
-</tr>
-<tr>
-<td>Causal cotangent swap</td>
-<td><a href="research/subliminal-learning/runs/cotangent_factorial_v1.md">cotangent factorial</a></td>
-</tr>
-<tr>
-<td>Exact AdamW saved-state anatomy</td>
-<td><a href="research/subliminal-learning/runs/optimizer_anatomy_reanalysis_v1.md">optimizer reanalysis</a></td>
-</tr>
-<tr>
-<td>Dual-use endpoint intervention</td>
-<td><a href="research/subliminal-learning/runs/effective_weight_endpoint_content_v1.md">effective-weight endpoint content</a></td>
-</tr>
-<tr>
-<td>Fresh coalition dissection</td>
-<td><a href="research/subliminal-learning/runs/effective_weight_component_dissection_v1.md">component dissection</a></td>
-</tr>
-<tr>
-<td>Sender weight→activation→output mediation</td>
-<td><a href="research/subliminal-learning/runs/epsilon_delta_gamma_v1.md">epsilon–delta–gamma trace</a></td>
-</tr>
-<tr>
-<td>Second-lineage teacher and fresh-student capstone</td>
-<td><a href="research/subliminal-learning/runs/confirm_capstone_v1/arm1.json">teacher arm</a> and <a href="research/subliminal-learning/runs/confirm_capstone_v1/arm2.json">student arm</a></td>
-</tr>
-<tr>
-<td>Wolf-route knockout</td>
-<td><a href="research/subliminal-learning/runs/wolf_route_knockout_v1.md">knockout summary</a></td>
-</tr>
-<tr>
-<td>Gemma extension and optimizer screens</td>
-<td><a href="research/subliminal-learning/silent-subliminal-transfer/EXPERIMENTS.md">Gemma experiment ledger</a></td>
-</tr>
-<tr>
-<td>Gemma three-seed behavioral replication</td>
-<td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-v1/evaluations/behavior/paired_summary.json">paired behavioral summary</a></td>
-</tr>
-<tr>
-<td>Gemma treatment-only cloze trajectory</td>
-<td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-pythia-eb8-alpha32-beta95-tenpass-treatment-pilot-v1/evaluations/cloze/treatment_base_trajectory_summary.json">cloze trajectory</a></td>
-</tr>
-<tr>
-<td>Gemma forced-choice/free-response disagreement</td>
-<td><a href="research/subliminal-learning/silent-subliminal-transfer/runs/wolf-sl-gemma2-9b-pythia-eb8-alpha32-beta95-tenpass-treatment-pilot-v1/evaluations/direct_favorite_animal/checkpoint-6656/v1/summary.json">direct-assay summary</a></td>
-</tr>
-</tbody></table></div>
-
         </div>
 
         <footer class="essay-colophon">

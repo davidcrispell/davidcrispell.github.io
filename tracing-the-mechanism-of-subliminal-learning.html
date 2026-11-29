@@ -58,6 +58,100 @@
         </header>
 
         <div class="essay-body" data-footnotes-body data-no-dropcap>
+          <section class="results-appendix" aria-labelledby="results">
+            <h2 id="results">Results appendix</h2>
+            <p><em>for human reviewers, we present our results first</em></p>
+            <p class="note-inline"><a href="#writeup">Skip to the original writeup</a></p>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="PolyPythia-SL headline results, with updated lineage and knockout estimates from the research report">
+            <table class="data-table">
+              <caption>PolyPythia-SL headline results, with updated lineage and knockout estimates from the research report.</caption>
+              <thead><tr><th scope="col">Result</th><th scope="col">Evidence</th></tr></thead>
+              <tbody>
+                <tr><td><strong>SL confirmed at 160M</strong> (preregistered)</td><td>10/10 blocks, mean +0.123 logits, 95% CI [+0.110, +0.136], k=8 pairs × 10 blocks, positive-control gated</td></tr>
+                <tr><td><strong>Dose-responsive</strong></td><td>monotone +0.10 → +1.37 over 16 → 5,120 LoRA updates (~log-linear); P(wolf|10 animals) 4.6% → 15.7%</td></tr>
+                <tr><td><strong>Trait-specific</strong></td><td>wolf/lion double dissociation, 4/4 pairs</td></tr>
+                <tr><td><strong>Lineage decomposition</strong> (PolyPythia decoupled seeds)</td><td>At update 2,560, the two-run initialization pilot averaged +1.511 logits in the original lineage and +0.008 with a different initialization. In a separate paired comparison, changing only pretraining data order retained 39.2% of the effect. <a href="subliminal-learning-report.html#5-pretraining-lineage-controls-strength-and-persistence">Lineage comparisons and limits</a></td></tr>
+                <tr><td><strong>The trait route is causal but not loss-necessary</strong></td><td>The knockout removed 60.7% of transfer relative to sham across two seeds (64.2% and 57.5%). The two seeds showed no consistent preference-specific loss penalty. The endpoint test left the exact cost unresolved. <a href="research/subliminal-learning/runs/wolf_route_knockout_v1.md">Knockout results</a></td></tr>
+                <tr><td><strong>Coupling is credit-side</strong></td><td>bilinear factorization: the teacher's numbers alter the backward error signal delivered to late-layer writes (φ_D ≈ all of κ; φ_X ≈ 0)</td></tr>
+                <tr><td><strong>The dual-use circuit</strong></td><td>a rank-1-per-module reversible weight subspace (layers 8–11, QKV + MLP-out) jointly carries trait behavior <strong>and</strong> numeric fit — in teachers and students, bidirectionally, vs spectrum-matched shams</td></tr>
+                <tr><td><strong>Confirmed out of sample</strong></td><td>4/4 preregistered gates across a second teacher lineage and two prospectively fresh student seeds</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p>One architecture family at 160M, one trait class, one channel, 2–4 seeds per mechanism claim; three preregistered gates failed along the way and are recorded as failures (the original template-alignment bar; the static cross-loss predictor; the update-0 tangent gate). Scale generalization to instruction-tuned models is the open question that matters most.</p>
+            <p><a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/README.md#headline-results">Repository results table</a> · <a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/EXPERIMENTS.md">Full experiment ledger</a></p>
+            <h3>Trait information in the frequency of individual numbers</h3>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Agreement on the direction of token-frequency shifts across seven independently trained teachers">
+            <table class="data-table">
+              <caption>Agreement on the direction of token-frequency shifts across seven independently trained teachers.</caption>
+              <thead><tr><th scope="col">group</th><th scope="col">n</th><th scope="col">mean</th><th scope="col">range</th></tr></thead>
+              <tbody>
+                <tr><td>same-trait</td><td>9</td><td><strong>0.937</strong></td><td>[0.918, 0.949]</td></tr>
+                <tr><td>cross-trait</td><td>12</td><td><strong>0.750</strong></td><td>[0.715, 0.776]</td></tr>
+                <tr><td>effect-matched random</td><td>--</td><td>0.514</td><td>(chance)</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p>All nine same-trait pairs exceeded all twelve cross-trait pairs. The lowest same-trait pair scored 0.918, below the preregistered floor of 0.93. Prediction of student transfer from these frequency shifts remained open. <a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/EXPERIMENTS.md#L2446-L2505">Experiment record</a></p>
+            <h3>Shared numerical output directions across lineages</h3>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Affinity between token directions reachable by random model perturbations">
+            <table class="data-table">
+              <caption>Affinity between token directions reachable by random model perturbations.</caption>
+              <thead><tr><th scope="col">cell</th><th scope="col">n</th><th scope="col">mean affinity</th><th scope="col">range</th></tr></thead>
+              <tbody>
+                <tr><td>shared-init / diff-order</td><td>1</td><td>0.482</td><td>--</td></tr>
+                <tr><td>shared-order / diff-init</td><td>3</td><td>0.504</td><td>[0.465, 0.528]</td></tr>
+                <tr><td>neither</td><td>6</td><td>0.531</td><td>[0.429, 0.582]</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Agreement between the token-frequency shifts induced by each lineage’s own trait teacher">
+            <table class="data-table">
+              <caption>Agreement between the token-frequency shifts induced by each lineage’s own trait teacher.</caption>
+              <thead><tr><th scope="col">cell</th><th scope="col">n</th><th scope="col">sign agreement</th><th scope="col">cosine</th></tr></thead>
+              <tbody>
+                <tr><td>shared-init (ds1 x ds2)</td><td>1</td><td>0.611</td><td><strong>+0.701 (highest of all 10 pairs)</strong></td></tr>
+                <tr><td>shared-order</td><td>3</td><td>0.657</td><td>+0.248 to +0.589</td></tr>
+                <tr><td>neither</td><td>6</td><td>0.616</td><td>+0.309 to +0.631</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p>With matched sample sizes, cross-lineage affinity averaged 0.88 times within-model affinity. There was only one shared-initialization pair in the trait comparison. <a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/EXPERIMENTS.md#L2658-L2710">Experiment record</a></p>
+            <h3>Direct readout from the teacher’s weights</h3>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Alignment of the direct unembedding readout with the measured shift in number probabilities, assessed against 200 matched-norm random draws">
+            <table class="data-table">
+              <caption>Alignment of the direct unembedding readout with the measured shift in number probabilities, assessed against 200 matched-norm random draws.</caption>
+              <thead><tr><th scope="col">lineage</th><th scope="col">full</th><th scope="col">rank1</th><th scope="col">late_all</th><th scope="col">early_all</th></tr></thead>
+              <tbody>
+                <tr><td>standard</td><td>+0.323</td><td>+0.494</td><td>+0.516</td><td>-0.028</td></tr>
+                <tr><td>ds1</td><td>+0.398</td><td>+0.633</td><td>+0.684</td><td>-0.068</td></tr>
+                <tr><td>ds2</td><td>+0.148</td><td>+0.664</td><td>+0.544</td><td>-0.199</td></tr>
+                <tr><td>ws1</td><td>+0.413</td><td>+0.782</td><td>+0.650</td><td>+0.161</td></tr>
+                <tr><td>ws3</td><td>+0.335</td><td>+0.643</td><td>+0.464</td><td>-0.019</td></tr>
+                <tr><td><strong>MEAN</strong></td><td><strong>+0.324</strong></td><td><strong>+0.643</strong></td><td><strong>+0.572</strong></td><td><strong>-0.031</strong></td></tr>
+                <tr><td>exceeds own null p95</td><td>4/5</td><td><strong>5/5</strong></td><td><strong>5/5</strong></td><td><strong>0/5</strong></td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p>For all five lineages, isolating the rank-one component increased alignment relative to the full teacher. Only three lineages met the two preregistered thresholds together, short of the four required. <a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/EXPERIMENTS.md#L2854-L2909">Experiment record</a></p>
+            <h3>Swapping backward credit and forward inputs</h3>
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Held-out wolf-margin changes and numerical negative log-likelihood after 256 updates on two seeds">
+            <table class="data-table">
+              <caption>Held-out wolf-margin changes and numerical negative log-likelihood after 256 updates on two seeds.</caption>
+              <thead><tr><th scope="col">arm</th><th scope="col">credit from</th><th scope="col">inputs from</th><th scope="col">seed 87001</th><th scope="col">seed 87002</th><th scope="col">mean</th><th scope="col">numeric NLL</th></tr></thead>
+              <tbody>
+                <tr><td>natural</td><td>preference</td><td>preference</td><td>+0.4891</td><td>+0.4402</td><td><strong>+0.4646</strong></td><td>2.7778</td></tr>
+                <tr><td><strong>X_swap</strong></td><td><strong>preference</strong></td><td>control</td><td>+0.5491</td><td>+0.4645</td><td><strong>+0.5068</strong></td><td>2.7789</td></tr>
+                <tr><td>D_swap</td><td>control</td><td>preference</td><td>-0.1682</td><td>-0.0914</td><td><strong>-0.1298</strong></td><td>2.8050</td></tr>
+                <tr><td>control</td><td>control</td><td>control</td><td>-0.3110</td><td>-0.1586</td><td><strong>-0.2348</strong></td><td>2.8048</td></tr>
+                <tr><td>sham</td><td>random</td><td>preference</td><td>+0.1020</td><td>-0.0426</td><td><strong>+0.0297</strong></td><td>3.2552</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p>The natural, credit-swap, input-swap and control arms had numerical losses within 0.03 nats of each other. The random-credit sham degraded numerical fit by about 0.48 nats and failed the noninferiority test. The comparison covered one lineage and LoRA students. <a href="https://github.com/davidcrispell/Polypythia-SL/blob/6d6d210563fedb21e4dc6ff80565c98424448eeb/EXPERIMENTS.md#L3080-L3138">Experiment record</a></p>
+          </section>
+
+          <h2 id="writeup">Project overview</h2>
           <p><a href="https://github.com/davidcrispell/Polypythia-SL">PolyPythia-SL</a> is an experimental program on subliminal learning in <code>EleutherAI/pythia-160m</code> and the PolyPythia decoupled-seed variants. It began as a replication and became a mechanism: a teacher fine-tuned to prefer wolves emits semantically empty number sequences, a student trained on those numbers acquires the preference, and this happens because a compact trait circuit writes directly into the teacher&rsquo;s number-token distribution &mdash; after which the student&rsquo;s own backpropagation finds that same circuit as the general solution to fitting the shifted distribution.</p>
 
           <h2>The Phenomenon</h2>
