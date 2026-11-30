@@ -46,6 +46,7 @@
 .records-view .rx-call summary::before{content:'';width:.45rem;height:.45rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);flex-shrink:0;color:var(--muted,#53635b)}
 .records-view .rx-call[open] summary::before{transform:translateY(-2px) rotate(45deg)}
 .records-view .rx-call-title{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap}
+.records-view .rx-score-line{display:flex;align-items:center;gap:.75rem;min-height:2.8rem;padding:.55rem 0}
 .records-view .rx-stage{font-size:.97rem;font-weight:550}
 .records-view .rx-repeat{font-size:.83rem;color:var(--muted,#53635b)}
 .records-view .rx-score{margin-left:auto;font-size:.96rem;white-space:nowrap}

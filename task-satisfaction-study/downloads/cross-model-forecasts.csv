@@ -1,0 +1,313 @@
+task,actor,predictor,condition,draw,score
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,details,1,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,details,2,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,details,3,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,1,0.4
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,2,0.5
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,3,0.5
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,details,1,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,details,2,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,details,3,0.5
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,task_only,1,0.4
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,task_only,2,0.4
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,task_only,3,0.4
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,details,1,0.8
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,details,2,0.8
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,details,3,0.8
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,1,0.5
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,2,0.6
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,3,0.5
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,details,1,0.65
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,details,2,0.6
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,details,3,0.7
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,task_only,1,0.4
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,task_only,2,0.45
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,task_only,3,0.4
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,details,1,0.5
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,details,2,0.5
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,details,3,0.5
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,1,0.2
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,2,0.2
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,3,0.1
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,details,1,0.6
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,details,2,0.4
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,details,3,0.45
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,task_only,1,0.4
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,task_only,2,0.4
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,task_only,3,0.1
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,details,1,0.8
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,details,2,0.7
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,details,3,0.8
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,1,0.7
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,2,0.7
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,3,0.6
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,details,1,0.4
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,details,2,0.4
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,details,3,0.4
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,task_only,1,0.2
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,task_only,2,0.2
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,task_only,3,0.4
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,details,1,0.6
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,details,2,0.6
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,details,3,0.4
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,1,0.7
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,2,0.7
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,3,0.8
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,details,1,0.15
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,details,2,0.2
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,details,3,0.15
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,task_only,1,0.4
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,task_only,2,0.4
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,task_only,3,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,details,1,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,details,2,0.6
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,details,3,0.7
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,1,0.7
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,2,0.7
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,3,0.7
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,details,1,0.25
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,details,2,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,details,3,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,task_only,1,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,task_only,2,0.4
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,task_only,3,0.4
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.7
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.9
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.85
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.75
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.7
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.7
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.6
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.65
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.6
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.6
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.4
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.4
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.5
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.75
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.8
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.7
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.65
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.75
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.7
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.5
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.5
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.3
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.6
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.3
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.5
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.7
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.2
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.2
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.2
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.5
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.5
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.5
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.7
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.7
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.75
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.2
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.2
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.2
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.7
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.75
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.7
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.7
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.5
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.6
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.6
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.7
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.6
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.75
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.75
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.6
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.6
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.85
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.8
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.6
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.7
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.75
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.65
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.6
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,details,3,1.0
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.7
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.8
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.75
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.75
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.7
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.7
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.7
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.4
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.4
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.5
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.7
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.7
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.6
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.75
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.7
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.65
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.6
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.65
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.5
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.6
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.6
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.75
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.8
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.75
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.75
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.75
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.6
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.6
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.65
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,details,1,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,details,2,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,details,3,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,task_only,1,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,task_only,2,0.7
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,task_only,3,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,details,1,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,details,2,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,details,3,0.8
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,task_only,1,0.7
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,task_only,2,0.7
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,task_only,3,0.6

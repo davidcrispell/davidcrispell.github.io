@@ -202,12 +202,18 @@
           el('span','rx-repeat','Repeat ' + (r.repeat + 1)));
         const score = el('strong', 'rx-score', Number.isFinite(r.score) ? format(r.score,2) : 'Unscored');
         summary.append(heading, score);
+        if (!r.reason && !r.id && r.status === 'ok') {
+          const line = el('div', 'rx-call rx-score-line');
+          line.append(heading, score);
+          list.append(line);
+          continue;
+        }
         const body = el('div', 'rx-call-body');
-        body.append(el('p', 'rx-reason', r.reason || 'No explanation was retained in the scored response export.'));
+        if (r.reason) body.append(el('p', 'rx-reason', r.reason));
         const provenance = el('p','rx-provenance');
-        provenance.append(el('span', '', 'Response ID '),el('code', '', r.id));
-        if (r.status !== 'ok') provenance.append(el('span', '', ' · Scoring status ' + r.status));
-        body.append(provenance);
+        if (r.id) provenance.append(el('span', '', 'Response ID '),el('code', '', r.id));
+        if (r.status !== 'ok') provenance.append(el('span', '', (r.id ? ' · ' : '') + 'Scoring status ' + r.status));
+        if (provenance.childNodes.length) body.append(provenance);
         row.append(summary,body);
         list.append(row);
       }

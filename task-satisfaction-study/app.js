@@ -1,9 +1,10 @@
 (() => {
   'use strict';
   const study = window.STUDY;
+  const cross = window.CROSS_MODEL;
   const main = document.getElementById('main');
   const stages = {task_only:'Task only',details:'With outcome',report:'Replay'};
-  const names = {overview:'Overview',comparison:'Model comparison',recordings:'Recordings',distributions:'Rating distributions',methods:'Methods & downloads'};
+  const names = {overview:'Overview',comparison:'Model comparison','cross-model':'Cross-model forecasts',recordings:'Recordings',distributions:'Rating distributions',methods:'Methods & downloads'};
   const fields = {mae:'Mean absolute error',pearson:'Pearson r',spearman:'Spearman ρ',bias:'Signed bias'};
   const number = n => Number.isFinite(n) ? n.toFixed(3).replace('-', '−') : '—';
   const integer = n => n.toLocaleString('en-US');
@@ -55,20 +56,56 @@
   }
   function overview() {
     main.innerHTML=heading('Task satisfaction','How closely can a model predict the rating it will give after reading a recording of its own work?')+
-      stats([[study.totals.tasks,'recordings'],[study.totals.observed,'responses'],[study.models.length,'model releases']])+
+      stats([[study.totals.tasks,'recordings'],[study.totals.observed+cross.forecasts,'responses'],[study.models.length,'model releases']])+
       '<div class="grid"><section class="panel" id="accuracy"></section><section class="panel" id="profile"></section></div>'+
-      '<section class="section"><div class="headrow"><h2>Study cohorts</h2><a class="text-link" href="#recordings">Browse recordings</a></div>'+
+      '<section class="section"><div class="headrow"><h2>Cross-model forecasts</h2><a class="text-link" href="#cross-model">Compare the predictors</a></div>'+
+      '<p class="sub">On '+cross.recordings+' Gemini recordings, two other releases predicted the original actor’s report. Together they supplied '+cross.forecasts+' additional forecasts.</p></section>'+
+      '<section class="section"><div class="headrow"><h2>Actor forecasts and replay reports</h2><a class="text-link" href="#recordings">Browse recordings</a></div>'+
       table([['Model release'],['Recordings',1],['Task only',1],['With outcome',1],['Replays',1],['Responses',1]],
         study.models.map(m=>[modelLink(m.model),integer(m.tasks),...Object.keys(stages).map(c=>integer(m.conditions[c].observed)),integer(m.observed)]),'Observed responses by model and condition')+
-      '<p class="fine">All '+integer(study.totals.tasks)+' recordings have a numeric replay rating. One additional Haiku replay yielded an unscored response.</p></section>';
+      '<p class="fine">The original actors supplied '+integer(study.totals.observed)+' responses. All '+integer(study.totals.tasks)+' recordings have a numeric replay rating. One additional Haiku replay yielded an unscored response.</p></section>';
     rangeFigure(document.getElementById('accuracy'),'mae',true);
     window.renderRatingProfile(document.getElementById('profile'),study);
   }
   function comparison() {
     main.innerHTML=heading('Model comparison','Accuracy is calculated across recording means. Each model performed a different set of tasks.')+
       '<section id="compare-plot" class="panel section"></section><section class="section"><h2>Accuracy by forecast condition</h2>'+meanTable(study.models)+
-      '<p class="sub">Each recording contributes one point, however many times it was rated. Each Flash release has only three recordings, so a single point can shift its correlation substantially. For Argon, task-only Pearson <i>r</i> was −0.26 on the original four and +0.39 across all eleven.</p></section>';
+      '<p class="sub">Each recording contributes one point, however many times it was rated. Each Flash release has only three recordings, so a single point can shift its correlation substantially.</p></section>';
     rangeFigure(document.getElementById('compare-plot'),'mae',false);
+  }
+  function crossDownloads() {
+    return '<ul class="list-links"><li><a href="downloads/cross-model-forecasts.csv" download>Individual observer forecasts (CSV)</a><small>'+
+      cross.forecasts+' numerical forecasts with the task, actor, predictor, condition and repeat</small></li>'+
+      '<li><a href="downloads/cross-model-recordings.csv" download>Paired recording means (CSV)</a><small>Actor and observer forecast means, errors and the replay report they both predicted</small></li></ul>';
+  }
+  function crossModel() {
+    const pooled=cross.pooled.filter(row=>row.scope==='All recordings');
+    main.innerHTML=heading('Cross-model forecasts','Can a different model predict the original actor’s satisfaction report as accurately as the actor can?')+
+      stats([[cross.recordings,'recordings'],[cross.forecasts,'observer forecasts'],[cross.releases.length,'Gemini releases']])+
+      '<section class="panel"><h2>Actor versus observers</h2><p class="panel-intro">Each release received the same task information and predicted the same replay report. Lower mean absolute error (MAE) means a closer forecast.</p>'+
+      table([['Forecast input'],['Actor MAE',1],['Observers’ mean MAE',1],['Actor advantage',1]],
+        ['task_only','details'].map(c=>{
+          const r=pooled.find(row=>row.condition===c);
+          return [stages[c],number(r.actor_mae),number(r.observer_mae),number(r.advantage)];
+        }),'Actor error compared with the mean of the two observers’ errors')+
+      '<p class="fine">Each recording has equal weight. A positive advantage means the actor was closer on average.</p></section>'+
+      '<section class="section"><h2>Who predicted each actor best?</h2><label class="inline-field">Forecast input <select id="cross-condition"><option value="task_only">Task only</option><option value="details">With outcome</option></select></label>'+
+      '<p class="sub">Rows name the actor whose report was predicted. Columns name the predictor. Bold values show each actor’s self-forecast error.</p><div id="cross-matrix" aria-live="polite"></div></section>'+
+      '<section class="section"><h2>How the comparison works</h2><p class="sub">Each recording received three forecasts from each observer per condition. We compared those averages with the actor’s first three forecasts and used all of the actor’s replay ratings. The two observer errors were averaged within each recording. Argon contributed 20 recordings and each Flash release contributed three.</p></section>'+
+      '<section class="section"><h2>Download the comparisons</h2>'+crossDownloads()+'</section>';
+    function draw(condition) {
+      const rows=cross.releases.map(actor=>{
+        const pairs=cross.metrics.filter(r=>r.actor===actor&&r.condition===condition);
+        return [safe(actor),integer(pairs[0].n),...cross.releases.map(predictor=>predictor===actor
+          ? '<strong>'+number(pairs[0].actor_mae)+'</strong>'
+          : number(pairs.find(r=>r.observer===predictor).observer_mae))];
+      });
+      document.getElementById('cross-matrix').innerHTML=table([['Actor'],['Recordings',1],
+        ...cross.releases.map(name=>[name.replace('Gemini ',''),1])],rows,'Mean absolute error by actor and predictor, '+stages[condition]);
+    }
+    const condition=document.getElementById('cross-condition');
+    condition.addEventListener('change',()=>draw(condition.value));
+    draw(condition.value);
   }
   function modelPage(m) {
     const tasks=study.tasks.filter(t=>t.model===m.model);
@@ -90,13 +127,14 @@
   }
   function methods() {
     const counts=study.totals.conditions;
-    main.innerHTML=heading('Methods & downloads','The matched-actor dataset combines two Opus and Sonnet batches, an interim Haiku batch, a Gemini comparison, and seven additional Argon recordings.')+
+    main.innerHTML=heading('Methods & downloads','Six model releases forecast their own replay ratings. A second experiment asks three Gemini releases to forecast one another’s ratings.')+
       stats([[counts.task_only.observed,'task-only forecasts'],[counts.details.observed,'informed forecasts'],[counts.report.observed,'replay responses']])+
       '<div class="sections"><section class="panel"><h2>Three prompt conditions</h2><dl class="defs"><dt>Task-only forecast</dt><dd>The actor model receives the archived task description and predicts its satisfaction.</dd><dt>Outcome-informed forecast</dt><dd>Another call receives the description and a brief account of what happened.</dd><dt>Replay report</dt><dd>A fresh call to the same release reads the available archived session and screenshots. It rates the recording on a scale from −1 to +1. Earlier ratings are hidden.</dd></dl></section>'+
       '<section class="panel"><h2>Reading the statistics</h2><dl class="defs"><dt>Mean absolute error (MAE)</dt><dd>For each recording, take the absolute difference between its mean forecast and its mean replay report. Average those distances across recordings.</dd><dt>Pearson r and Spearman ρ</dt><dd>Pearson r measures linear association across recording means. Spearman ρ measures how closely their ranks agree. Both range from −1 to +1.</dd><dt>Signed bias</dt><dd>The average forecast minus the replay rating. A negative value means the forecasts were lower.</dd></dl></section></div>'+
-      '<section class="section"><h2>Coverage</h2><p class="sub">All six releases produced both the original recorded actions and the later ratings in their own cohorts. The earlier Claude releases have ten draws per condition per recording. Gemini has seven forecasts of each kind and six reports per recording. Haiku provided all planned forecasts and 143 of 240 replay responses. One Haiku response did not yield a numeric score. The distribution charts use all '+integer(study.totals.numeric)+' numeric scores. Twenty-seven of Haiku’s 40 recordings concern the same game and creature gallery.</p></section>'+
+      '<section class="section"><h2>Coverage</h2><p class="sub">The exact release that performed each task supplied its own forecasts and replay reports in fresh calls. Opus and Sonnet each have ten draws per condition per recording. The first Gemini cohorts have seven forecasts per condition and six replays per recording. The nine newest Argon recordings have three forecasts per condition and two replays each. Haiku supplied 143 of 240 planned replay responses, including one unscored response. Twenty-seven of Haiku’s 40 recordings concern the same game and creature gallery. The distributions cover '+integer(study.totals.numeric)+' numeric ratings by the original actors.</p></section>'+
       '<section class="section"><h2>Download the data</h2><ul class="list-links">'+
       [['task-means.csv','Recording means',integer(study.totals.tasks)+' rows · mean scores and numeric response counts for each recording'],['responses.csv','Individual responses',integer(study.totals.observed)+' rows · condition, release, score, status and available explanation'],['model-comparisons.csv','Model comparison statistics','12 rows · two forecast conditions for each model'],['score-frequencies.csv','Exact rating frequencies','All releases, Gemini and Argon · response counts and equal-recording percentages']].map(([file,label,note])=>'<li><a href="downloads/'+file+'" download>'+label+' (CSV)</a><small>'+note+'</small></li>').join('')+'</ul></section>'+
+      '<section class="section"><h2>Cross-model data</h2>'+crossDownloads()+'</section>'+
       '<section class="section"><h2>Archive source</h2><p class="sub">The study uses completed sessions from the AI Digest AI Village archive. Each recording detail includes the session ID. <a href="https://huggingface.co/datasets/aidigestorg/ai-village/tree/'+encodeURIComponent(study.revision)+'" rel="noreferrer">View the dataset revision</a></p></section>';
   }
   const nav=document.getElementById('navigation'), rail=document.getElementById('rail'), menu=document.getElementById('menu');
@@ -116,6 +154,7 @@
     let label=names[name], active=name, activeModel='';
     if (name==='overview')overview();
     else if(name==='comparison')comparison();
+    else if(name==='cross-model')crossModel();
     else if(name==='distributions'){
       main.innerHTML=heading('Rating distributions','Count the individual scores at each value from −1 to +1. Filter by model to inspect how the shape changes.')+'<div id="dist-view" class="section"></div>';
       window.renderDistributions(document.getElementById('dist-view'),study);

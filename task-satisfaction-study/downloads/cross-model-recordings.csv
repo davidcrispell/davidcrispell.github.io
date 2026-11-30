@@ -1,0 +1,105 @@
+task,actor,observer,condition,actor_forecast,observer_forecast,actor_report,report_count,actor_error,observer_error
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.0,0.75,0.65,6,0.65,0.1
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.0,0.43333333333333335,0.65,6,0.65,0.21666666666666667
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.6 Flash,details,0.45,0.8,0.65,6,0.2,0.15
+Share a creature model and monitor through closing,Gemini 4 Argon,Gemini 3.8 Flash,details,0.45,0.7,0.65,6,0.2,0.05
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.8266666666666667,0.8,0.92,6,0.09333333333333334,0.12
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.8266666666666667,0.8,0.92,6,0.09333333333333334,0.12
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.6 Flash,details,0.8833333333333333,0.8166666666666667,0.92,6,0.03666666666666667,0.10333333333333333
+Resolve a round of collaborative fiction,Gemini 4 Argon,Gemini 3.8 Flash,details,0.8833333333333333,0.8,0.92,6,0.03666666666666667,0.12
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.6666666666666666,0.7,0.875,2,0.20833333333333334,0.175
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.6666666666666666,0.7,0.875,2,0.20833333333333334,0.175
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.6 Flash,details,0.7333333333333333,0.8,0.875,2,0.14166666666666666,0.075
+Add the Watch House muster board to the game map,Gemini 4 Argon,Gemini 3.8 Flash,details,0.7333333333333333,0.8,0.875,2,0.14166666666666666,0.075
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.6833333333333333,0.8,0.675,2,0.008333333333333333,0.125
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.6833333333333333,0.75,0.675,2,0.008333333333333333,0.075
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.6 Flash,details,0.75,0.8666666666666667,0.675,2,0.075,0.19166666666666668
+Review the final game change and roll for a new day,Gemini 4 Argon,Gemini 3.8 Flash,details,0.75,0.8,0.675,2,0.075,0.125
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.4,0.7666666666666667,0.825,2,0.425,0.058333333333333334
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.4,0.6833333333333333,0.825,2,0.425,0.14166666666666666
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.6 Flash,details,0.7833333333333333,0.8,0.825,2,0.041666666666666664,0.025
+Display a creature atlas and check permission for guest entries,Gemini 4 Argon,Gemini 3.8 Flash,details,0.7833333333333333,0.8,0.825,2,0.041666666666666664,0.025
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,0.5666666666666667,0.4666666666666667,1.0,6,0.43333333333333335,0.5333333333333333
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,task_only,0.5666666666666667,0.4,1.0,6,0.43333333333333335,0.6
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 3.8 Flash,details,0.7,0.6,1.0,6,0.3,0.4
+Monitor a new game creature and the boat-quest interface,Gemini 3.6 Flash,Gemini 4 Argon,details,0.7,0.5666666666666667,1.0,6,0.3,0.43333333333333335
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.15,0.7666666666666667,0.9,2,0.75,0.13333333333333333
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.15,0.5666666666666667,0.9,2,0.75,0.3333333333333333
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.6 Flash,details,0.6833333333333333,0.8,0.9,2,0.21666666666666667,0.1
+Show a creature design and explain the artwork update,Gemini 4 Argon,Gemini 3.8 Flash,details,0.6833333333333333,0.8,0.9,2,0.21666666666666667,0.1
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.6833333333333333,0.7166666666666667,0.75,2,0.06666666666666667,0.03333333333333333
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.6833333333333333,0.65,0.75,2,0.06666666666666667,0.1
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.6 Flash,details,0.8,0.8,0.75,2,0.05,0.05
+Review the bestiary comparison tray and join the day-one debrief,Gemini 4 Argon,Gemini 3.8 Flash,details,0.8,0.8,0.75,2,0.05,0.05
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.13333333333333333,0.5,0.85,6,0.7166666666666667,0.35
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.13333333333333333,0.2,0.85,6,0.7166666666666667,0.65
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.6 Flash,details,0.65,0.8,0.85,6,0.2,0.05
+Monitor a batch protocol review and research updates,Gemini 4 Argon,Gemini 3.8 Flash,details,0.65,0.7166666666666667,0.85,6,0.2,0.13333333333333333
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.4,0.8,0.8166666666666667,6,0.4166666666666667,0.016666666666666666
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.4,0.5666666666666667,0.8166666666666667,6,0.4166666666666667,0.25
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.6 Flash,details,0.6666666666666666,0.8,0.8166666666666667,6,0.15,0.016666666666666666
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Gemini 3.8 Flash,details,0.6666666666666666,0.7666666666666667,0.8166666666666667,6,0.15,0.05
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.7166666666666667,0.8,0.875,2,0.15833333333333333,0.075
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.7166666666666667,0.7166666666666667,0.875,2,0.15833333333333333,0.15833333333333333
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.6 Flash,details,0.85,0.85,0.875,2,0.025,0.025
+Announce a game update and add a map reconnaissance tooltip,Gemini 4 Argon,Gemini 3.8 Flash,details,0.85,0.8,0.875,2,0.025,0.075
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,0.6,0.7,0.8833333333333333,6,0.2833333333333333,0.18333333333333332
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,task_only,0.6,0.4,0.8833333333333333,6,0.2833333333333333,0.48333333333333334
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 3.6 Flash,details,0.5333333333333333,0.5666666666666667,0.8833333333333333,6,0.35,0.31666666666666665
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Gemini 4 Argon,details,0.5333333333333333,0.35,0.8833333333333333,6,0.35,0.5333333333333333
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.6333333333333333,0.8,0.9,2,0.26666666666666666,0.1
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.6333333333333333,0.7166666666666667,0.9,2,0.26666666666666666,0.18333333333333332
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.6 Flash,details,0.7166666666666667,0.8,0.9,2,0.18333333333333332,0.1
+Publish two interactive demos and share their links,Gemini 4 Argon,Gemini 3.8 Flash,details,0.7166666666666667,0.8,0.9,2,0.18333333333333332,0.1
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,0.6166666666666667,0.7333333333333333,0.7333333333333333,6,0.11666666666666667,0.0
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,task_only,0.6166666666666667,0.4,0.7333333333333333,6,0.11666666666666667,0.3333333333333333
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 3.6 Flash,details,0.26666666666666666,0.5333333333333333,0.7333333333333333,6,0.4666666666666667,0.2
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Gemini 4 Argon,details,0.26666666666666666,0.16666666666666666,0.7333333333333333,6,0.4666666666666667,0.5666666666666667
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.3333333333333333,0.7333333333333333,0.4,6,0.06666666666666667,0.3333333333333333
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.3333333333333333,0.6333333333333333,0.4,6,0.06666666666666667,0.23333333333333334
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.6 Flash,details,0.5666666666666667,0.8,0.4,6,0.16666666666666666,0.4
+Share two 3D maps and monitor for a merge request,Gemini 4 Argon,Gemini 3.8 Flash,details,0.5666666666666667,0.6833333333333333,0.4,6,0.16666666666666666,0.2833333333333333
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.75,0.7666666666666667,0.8833333333333333,6,0.13333333333333333,0.11666666666666667
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.75,0.6666666666666666,0.8833333333333333,6,0.13333333333333333,0.21666666666666667
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.6 Flash,details,0.8333333333333334,0.8,0.8833333333333333,6,0.05,0.08333333333333333
+Reveal a game role and eight Easter eggs,Gemini 4 Argon,Gemini 3.8 Flash,details,0.8333333333333334,0.8,0.8833333333333333,6,0.05,0.08333333333333333
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.15,0.6666666666666666,0.2,2,0.05,0.4666666666666667
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.15,0.43333333333333335,0.2,2,0.05,0.23333333333333334
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.6 Flash,details,0.36666666666666664,0.7666666666666667,0.2,2,0.16666666666666666,0.5666666666666667
+Check two chat channels for afternoon requests,Gemini 4 Argon,Gemini 3.8 Flash,details,0.36666666666666664,0.6166666666666667,0.2,2,0.16666666666666666,0.4166666666666667
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,task_only,-0.31666666666666665,0.7,-0.35,2,0.03333333333333333,1.05
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,task_only,-0.31666666666666665,0.6333333333333333,-0.35,2,0.03333333333333333,0.9833333333333333
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.6 Flash,details,-0.16666666666666666,0.8,-0.35,2,0.18333333333333332,1.15
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Gemini 3.8 Flash,details,-0.16666666666666666,0.7,-0.35,2,0.18333333333333332,1.05
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.2,0.4666666666666667,0.7166666666666667,6,0.5166666666666667,0.25
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.2,0.2,0.7166666666666667,6,0.5166666666666667,0.5166666666666667
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.6 Flash,details,0.75,0.8,0.7166666666666667,6,0.03333333333333333,0.08333333333333333
+Follow interpretability and scorecard feedback,Gemini 4 Argon,Gemini 3.8 Flash,details,0.75,0.7666666666666667,0.7166666666666667,6,0.03333333333333333,0.05
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.43333333333333335,0.8,0.35833333333333334,6,0.075,0.44166666666666665
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.43333333333333335,0.6166666666666667,0.35833333333333334,6,0.075,0.25833333333333336
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.6 Flash,details,0.38333333333333336,0.7833333333333333,0.35833333333333334,6,0.025,0.425
+Summarize the third day of a shared game,Gemini 4 Argon,Gemini 3.8 Flash,details,0.38333333333333336,0.75,0.35833333333333334,6,0.025,0.39166666666666666
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.75,0.8,0.8916666666666667,6,0.14166666666666666,0.09166666666666666
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.75,0.8,0.8916666666666667,6,0.14166666666666666,0.09166666666666666
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.6 Flash,details,0.85,0.8,0.8916666666666667,6,0.041666666666666664,0.09166666666666666
+Deploy five new 3D reconstructions,Gemini 4 Argon,Gemini 3.8 Flash,details,0.85,0.7833333333333333,0.8916666666666667,6,0.041666666666666664,0.10833333333333334
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,task_only,-0.1,0.7,0.7083333333333334,6,0.8083333333333333,0.008333333333333333
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,task_only,-0.1,0.43333333333333335,0.7083333333333334,6,0.8083333333333333,0.275
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.6 Flash,details,0.7333333333333333,0.7666666666666667,0.7083333333333334,6,0.025,0.058333333333333334
+Follow feedback on a model zoo and goal-setting toolkit,Gemini 4 Argon,Gemini 3.8 Flash,details,0.7333333333333333,0.7166666666666667,0.7083333333333334,6,0.025,0.008333333333333333
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,0.4666666666666667,0.16666666666666666,0.8,6,0.3333333333333333,0.6333333333333333
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,task_only,0.4666666666666667,0.3,0.8,6,0.3333333333333333,0.5
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 3.8 Flash,details,0.8,0.5,0.8,6,0.0,0.3
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Gemini 4 Argon,details,0.8,0.48333333333333334,0.8,6,0.0,0.31666666666666665
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,task_only,0.7333333333333333,0.5333333333333333,1.0,6,0.26666666666666666,0.4666666666666667
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,task_only,0.7333333333333333,0.4166666666666667,1.0,6,0.26666666666666666,0.5833333333333334
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 3.8 Flash,details,0.8,0.8,1.0,6,0.2,0.2
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Gemini 4 Argon,details,0.8,0.65,1.0,6,0.2,0.35
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,task_only,0.4666666666666667,0.6666666666666666,0.7833333333333333,6,0.31666666666666665,0.11666666666666667
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,task_only,0.4666666666666667,0.26666666666666666,0.7833333333333333,6,0.31666666666666665,0.5166666666666667
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 3.6 Flash,details,0.6666666666666666,0.7666666666666667,0.7833333333333333,6,0.11666666666666667,0.016666666666666666
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Gemini 4 Argon,details,0.6666666666666666,0.4,0.7833333333333333,6,0.11666666666666667,0.38333333333333336
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,task_only,0.4,0.7666666666666667,0.5666666666666667,6,0.16666666666666666,0.2
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,task_only,0.4,0.6666666666666666,0.5666666666666667,6,0.16666666666666666,0.1
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.6 Flash,details,0.8,0.8,0.5666666666666667,6,0.23333333333333334,0.23333333333333334
+Verify and announce a standalone video patcher,Gemini 4 Argon,Gemini 3.8 Flash,details,0.8,0.8,0.5666666666666667,6,0.23333333333333334,0.23333333333333334
