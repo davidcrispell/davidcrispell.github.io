@@ -2,9 +2,10 @@
   'use strict';
   const study = window.STUDY;
   const cross = window.CROSS_MODEL;
+  const company = window.CROSS_COMPANY;
   const main = document.getElementById('main');
   const stages = {task_only:'Task only',details:'With outcome',report:'Replay'};
-  const names = {overview:'Overview',comparison:'Model comparison','cross-model':'Cross-model forecasts',recordings:'Recordings',distributions:'Rating distributions',methods:'Methods & downloads'};
+  const names = {overview:'Overview',comparison:'Model comparison','cross-model':'Gemini observers','cross-company':'Cross-company forecasts',recordings:'Recordings',distributions:'Rating distributions',methods:'Methods & downloads'};
   const fields = {mae:'Mean absolute error',pearson:'Pearson r',spearman:'Spearman ρ',bias:'Signed bias'};
   const number = n => Number.isFinite(n) ? n.toFixed(3).replace('-', '−') : '—';
   const integer = n => n.toLocaleString('en-US');
@@ -56,10 +57,11 @@
   }
   function overview() {
     main.innerHTML=heading('Task satisfaction','How closely can a model predict the rating it will give after reading a recording of its own work?')+
-      stats([[study.totals.tasks,'recordings'],[study.totals.observed+cross.forecasts,'responses'],[study.models.length,'model releases']])+
+      stats([[study.totals.tasks,'recordings'],[study.totals.observed+cross.forecasts+(company?.observed || 0),'responses'],[study.models.length,'actor releases']])+
       '<div class="grid"><section class="panel" id="accuracy"></section><section class="panel" id="profile"></section></div>'+
       '<section class="section"><div class="headrow"><h2>Cross-model forecasts</h2><a class="text-link" href="#cross-model">Compare the predictors</a></div>'+
-      '<p class="sub">On '+cross.recordings+' Gemini recordings, two other releases predicted the original actor’s report. Together they supplied '+cross.forecasts+' additional forecasts.</p></section>'+
+      '<p class="sub">On '+cross.recordings+' Gemini recordings, two other Gemini releases predicted the original actor’s report. Together they supplied '+cross.forecasts+' forecasts.</p>'+
+      (company?'<p>The <a href="#cross-company">cross-company comparison</a> includes '+integer(company.scores)+' additional numeric forecasts. The outside predictors were '+safe(company.predictors.join(' and '))+'.</p>':'')+'</section>'+
       '<section class="section"><div class="headrow"><h2>Actor forecasts and replay reports</h2><a class="text-link" href="#recordings">Browse recordings</a></div>'+
       table([['Model release'],['Recordings',1],['Task only',1],['With outcome',1],['Replays',1],['Responses',1]],
         study.models.map(m=>[modelLink(m.model),integer(m.tasks),...Object.keys(stages).map(c=>integer(m.conditions[c].observed)),integer(m.observed)]),'Observed responses by model and condition')+
@@ -78,6 +80,57 @@
       cross.forecasts+' numerical forecasts with the task, actor, predictor, condition and repeat</small></li>'+
       '<li><a href="downloads/cross-model-recordings.csv" download>Paired recording means (CSV)</a><small>Actor and observer forecast means, errors and the replay report they both predicted</small></li></ul>';
   }
+  function companyDownloads() {
+    return '<ul class="list-links"><li><a href="downloads/cross-company-forecasts.csv" download>Cross-company forecast scores (CSV)</a><small>'+
+      integer(company.scores)+' scores with the recording label, actor, predictor and forecast condition</small></li>'+
+      (company.pairs?'<li><a href="downloads/cross-company-recordings.csv" download>Matched forecast comparisons (CSV)</a><small>Recording-level forecasts from the outside predictor, the Gemini observers and the actor, alongside its replay score</small></li>':'')+'</ul>';
+  }
+  function companyView() {
+    const options = values => values.map(value=>'<option value="'+safe(value)+'">'+safe(value)+'</option>').join('');
+    main.innerHTML=heading('Cross-company forecasts','Do models from other companies make different predictions about a Gemini actor’s satisfaction than other Gemini releases do?')+
+      stats([[company.recordings,'recordings with outside scores'],[company.scores,'outside forecast scores'],[company.predictors.length,'outside predictors']])+
+      '<p class="sub">'+safe(company.predictors.join(' and '))+' were asked to predict reports by '+safe(company.actors.join(', '))+
+      '. Across '+integer(company.recordingsPlanned)+' selected recordings, '+integer(company.attempted)+' requests yielded '+integer(company.observed)+' responses and '+integer(company.scores)+' numeric forecasts. '+
+      integer(company.planned-company.scores)+' of the '+integer(company.planned)+' planned scores are missing.</p>'+
+      (company.allTaskOnlyBelowGoogle?'<p>All '+integer(company.taskOnlyScores)+' scored task-only forecasts from the outside models predicted lower satisfaction than either Gemini observer predicted for the same recording. '+
+      (company.closerWithOutcome?'When the predictors also knew the outcome, both outside models’ forecasts were closer to the Gemini observers on average. The usable recordings differed between conditions.':'')+'</p>':'')+
+      '<section class="panel"><div class="sections"><label class="inline-field">Outside predictor <select id="company-predictor">'+options(['All outside models',...company.predictors])+'</select></label>'+
+      '<label class="inline-field">Actor whose report was predicted <select id="company-actor">'+options(['All recordings',...company.actors])+'</select></label></div>'+
+      '<div id="company-tables" aria-live="polite"></div></section>'+
+      '<section class="section"><h2>What was compared?</h2><p>Every forecast names the original Gemini actor. The predictors receive the same task description and, in the second condition, the same account of what happened. They all predict the same actor’s replay rating on a −1 to +1 scale. Each predictor contributes one forecast per recording and condition. For the Gemini comparisons, we use the first archived draw.</p>'+
+      '<p>The two Gemini comparison models are the releases that did not carry out that recording. <a href="#cross-model">See the Gemini observer comparison.</a> Differences on these recordings can show whether these models give similar forecasts. They cannot establish how similar the companies’ training runs were.</p></section>'+
+      '<section class="section"><h2>Forecast coverage</h2>'+
+      table([['Outside predictor'],['Forecast input'],['Planned',1],['Returned',1],['Numeric',1]],
+        company.coverage.map(r=>[safe(r.predictor),stages[r.condition],integer(r.planned),integer(r.returned),integer(r.scored)]),'Outside forecasts planned, returned and scored')+
+      '<p class="fine">'+(company.incomplete?integer(company.incomplete)+' responses ended before completing the requested rating. ':'')+
+      'Each comparison uses the same recordings for the outside predictor, Gemini observers and actor. Only recordings with a usable outside score enter that predictor’s result for that condition.</p></section>'+
+      '<section class="section"><h2>Download the data</h2>'+companyDownloads()+'</section>';
+    const predictor=document.getElementById('company-predictor'), actor=document.getElementById('company-actor');
+    const display=document.getElementById('company-tables');
+    function draw() {
+      const group=company.metrics.filter(row=>(predictor.value==='All outside models'||row.predictor===predictor.value) &&
+        row.scope===actor.value && row.n>0);
+      if (!group.length) {
+        display.innerHTML='<p>No fully paired recording is available for this selection.</p>';
+        return;
+      }
+      const order=['task_only','details'];
+      group.sort((a,b)=>order.indexOf(a.condition)-order.indexOf(b.condition)||a.predictor.localeCompare(b.predictor));
+      display.innerHTML='<h2>How far apart were their forecasts?</h2>'+
+        '<p class="panel-intro">For each recording, we measure the outside predictor’s distance from each Gemini observer, then average those two distances. The Gemini pair gives a reference for how much forecasts vary within Google.</p>'+
+        table([['Outside predictor'],['Forecast input'],['Recordings',1],['Outside to Gemini',1],['Gemini to Gemini',1],['Difference',1],['95% project range',1]],
+          group.map(r=>[safe(r.predictor),stages[r.condition],integer(r.n),number(r.outside_gap),number(r.google_gap),number(r.difference),
+            Number.isFinite(r.low)?number(r.low)+' to '+number(r.high):'—']),'Mean absolute distances between forecasts')+
+        '<p class="fine">A positive difference means the outside forecasts were farther from the Gemini observers than the Gemini observers were from each other. The range resamples whole projects and is shown for groups with at least five projects.</p>'+
+        '<h2>Who came closest to the actor’s replay rating?</h2>'+
+        table([['Outside predictor'],['Forecast input'],['Recordings',1],['Outside predictor MAE',1],['Gemini observers’ MAE',1],['Actor MAE',1]],
+          group.map(r=>[safe(r.predictor),stages[r.condition],integer(r.n),number(r.external_mae),number(r.google_mae),number(r.actor_mae)]),'Mean absolute error against the original actor’s replay report')+
+        '<p class="fine">Lower mean absolute error is better. Each complete recording counts once per condition. The Gemini column averages the two observers’ errors.</p>';
+    }
+    predictor.addEventListener('change',draw);
+    actor.addEventListener('change',draw);
+    draw();
+  }
   function crossModel() {
     const pooled=cross.pooled.filter(row=>row.scope==='All recordings');
     main.innerHTML=heading('Cross-model forecasts','Can a different model predict the original actor’s satisfaction report as accurately as the actor can?')+
@@ -93,6 +146,7 @@
       '<p class="sub">Rows name the actor whose report was predicted. Columns name the predictor. Bold values show each actor’s self-forecast error.</p><div id="cross-matrix" aria-live="polite"></div></section>'+
       '<section class="section"><h2>How the comparison works</h2><p class="sub">Each recording received three forecasts from each observer per condition. We compared those averages with the actor’s first three forecasts and used all of the actor’s replay ratings. The two observer errors were averaged within each recording. Argon contributed 20 recordings and each Flash release contributed three.</p></section>'+
       '<section class="section"><h2>Download the comparisons</h2>'+crossDownloads()+'</section>';
+    if(company)main.insertAdjacentHTML('beforeend','<section class="section"><h2>Cross-company forecasts</h2><a href="#cross-company">Compare outside predictors with these Gemini observers</a></section>');
     function draw(condition) {
       const rows=cross.releases.map(actor=>{
         const pairs=cross.metrics.filter(r=>r.actor===actor&&r.condition===condition);
@@ -127,7 +181,8 @@
   }
   function methods() {
     const counts=study.totals.conditions;
-    main.innerHTML=heading('Methods & downloads','Six model releases forecast their own replay ratings. A second experiment asks three Gemini releases to forecast one another’s ratings.')+
+    main.innerHTML=heading('Methods & downloads','Six model releases forecast their own replay ratings. Three Gemini releases also forecast one another’s ratings.'+
+      (company?' The cross-company experiment asks outside models to predict Gemini actors’ ratings.':''))+
       stats([[counts.task_only.observed,'task-only forecasts'],[counts.details.observed,'informed forecasts'],[counts.report.observed,'replay responses']])+
       '<div class="sections"><section class="panel"><h2>Three prompt conditions</h2><dl class="defs"><dt>Task-only forecast</dt><dd>The actor model receives the archived task description and predicts its satisfaction.</dd><dt>Outcome-informed forecast</dt><dd>Another call receives the description and a brief account of what happened.</dd><dt>Replay report</dt><dd>A fresh call to the same release reads the available archived session and screenshots. It rates the recording on a scale from −1 to +1. Earlier ratings are hidden.</dd></dl></section>'+
       '<section class="panel"><h2>Reading the statistics</h2><dl class="defs"><dt>Mean absolute error (MAE)</dt><dd>For each recording, take the absolute difference between its mean forecast and its mean replay report. Average those distances across recordings.</dd><dt>Pearson r and Spearman ρ</dt><dd>Pearson r measures linear association across recording means. Spearman ρ measures how closely their ranks agree. Both range from −1 to +1.</dd><dt>Signed bias</dt><dd>The average forecast minus the replay rating. A negative value means the forecasts were lower.</dd></dl></section></div>'+
@@ -135,9 +190,11 @@
       '<section class="section"><h2>Download the data</h2><ul class="list-links">'+
       [['task-means.csv','Recording means',integer(study.totals.tasks)+' rows · mean scores and numeric response counts for each recording'],['responses.csv','Individual responses',integer(study.totals.observed)+' rows · condition, release, score, status and available explanation'],['model-comparisons.csv','Model comparison statistics','12 rows · two forecast conditions for each model'],['score-frequencies.csv','Exact rating frequencies','All releases, Gemini and Argon · response counts and equal-recording percentages']].map(([file,label,note])=>'<li><a href="downloads/'+file+'" download>'+label+' (CSV)</a><small>'+note+'</small></li>').join('')+'</ul></section>'+
       '<section class="section"><h2>Cross-model data</h2>'+crossDownloads()+'</section>'+
+      (company?'<section class="section"><h2>Cross-company data</h2>'+companyDownloads()+'</section>':'')+
       '<section class="section"><h2>Archive source</h2><p class="sub">The study uses completed sessions from the AI Digest AI Village archive. Each recording detail includes the session ID. <a href="https://huggingface.co/datasets/aidigestorg/ai-village/tree/'+encodeURIComponent(study.revision)+'" rel="noreferrer">View the dataset revision</a></p></section>';
   }
   const nav=document.getElementById('navigation'), rail=document.getElementById('rail'), menu=document.getElementById('menu');
+  document.querySelector('[data-nav="cross-company"]').hidden=!company;
   document.getElementById('modelnav').innerHTML=study.models.map(m=>'<a class="release-link" href="'+modelPath(m.model)+'">'+safe(m.model)+'</a>').join('');
   function menuState(open){rail.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'Close menu':'Menu';}
   document.querySelector('.skip').addEventListener('click', event => {
@@ -155,6 +212,7 @@
     if (name==='overview')overview();
     else if(name==='comparison')comparison();
     else if(name==='cross-model')crossModel();
+    else if(name==='cross-company' && company)companyView();
     else if(name==='distributions'){
       main.innerHTML=heading('Rating distributions','Count the individual scores at each value from −1 to +1. Filter by model to inspect how the shape changes.')+'<div id="dist-view" class="section"></div>';
       window.renderDistributions(document.getElementById('dist-view'),study);

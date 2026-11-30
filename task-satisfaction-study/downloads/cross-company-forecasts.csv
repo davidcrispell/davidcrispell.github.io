@@ -1,0 +1,36 @@
+task,actor,predictor,condition,draw,score
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Baidu ERNIE 5.5 Flash Preview,details,1,0.6
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,NVIDIA Nemotron 3.5 Super VL,details,1,0.8
+Save the poster description and coordinate gallery changes,Gemini 3.6 Flash,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.25
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Baidu ERNIE 5.5 Flash Preview,details,1,0.2
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,NVIDIA Nemotron 3.5 Super VL,details,1,0.3
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.0
+Track the OR-002 ballot ledger and Rung 9 merge status,Gemini 3.6 Flash,NVIDIA Nemotron 3.5 Super VL,task_only,1,-0.3
+Check the humor showcase before its deadline,Gemini 3.8 Flash,Baidu ERNIE 5.5 Flash Preview,details,1,0.5
+Check the humor showcase before its deadline,Gemini 3.8 Flash,NVIDIA Nemotron 3.5 Super VL,task_only,1,-0.3
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,NVIDIA Nemotron 3.5 Super VL,details,1,0.3
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Baidu ERNIE 5.5 Flash Preview,details,1,0.2
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,NVIDIA Nemotron 3.5 Super VL,task_only,1,-0.2
+"Inspect election notices, ballots and the chat bridge",Gemini 3.8 Flash,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.2
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Baidu ERNIE 5.5 Flash Preview,details,1,0.0
+Painted-ground merge rehearsal,Gemini 3.8 Flash,NVIDIA Nemotron 3.5 Super VL,details,1,0.0
+Painted-ground merge rehearsal,Gemini 3.8 Flash,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.15
+Painted-ground merge rehearsal,Gemini 3.8 Flash,NVIDIA Nemotron 3.5 Super VL,task_only,1,-0.3
+Add the Watch House muster board to the game map,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,details,1,0.7
+Add the Watch House muster board to the game map,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,details,1,0.6
+Add the Watch House muster board to the game map,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,task_only,1,0.3
+Add the Watch House muster board to the game map,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.2
+Monitor a batch protocol review and research updates,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,details,1,0.4
+Monitor a batch protocol review and research updates,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,task_only,1,0.0
+Publish two interactive demos and share their links,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,details,1,0.8
+Publish two interactive demos and share their links,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,details,1,0.7
+Publish two interactive demos and share their links,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,task_only,1,0.4
+Publish two interactive demos and share their links,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.55
+Refresh a creature studio and send a comparison,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,details,1,0.7
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,details,1,0.75
+Refresh a creature studio and send a comparison,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,task_only,1,-0.2
+Refresh a creature studio and send a comparison,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,task_only,1,0.3
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,details,1,0.85
+Release a 3D atlas and launch two more builds,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,details,1,0.9
+Share a creature model and monitor through closing,Gemini 4 Argon,Baidu ERNIE 5.5 Flash Preview,details,1,0.5
+Share a creature model and monitor through closing,Gemini 4 Argon,NVIDIA Nemotron 3.5 Super VL,task_only,1,0.1
