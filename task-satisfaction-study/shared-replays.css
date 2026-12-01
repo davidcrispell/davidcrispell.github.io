@@ -1,0 +1,13 @@
+.overview-findings { margin: 0 0 1.2rem; }
+.overview-findings h2 a { color: var(--ink); text-decoration-color: #a8bcb1; text-decoration-thickness: 1px; }
+.overview-findings p { margin: .6rem 0 0; }
+#replay-filter { margin: .5rem 0; }
+#reader-results .reader-track { display: block; position: relative; min-width: 7rem; height: 1.2rem; background: linear-gradient(to right, transparent calc(50% - 1px), var(--line) 50%, transparent calc(50% + 1px)); border-inline: 1px solid var(--line); }
+.reader-track i { position: absolute; top: 50%; }
+.reader-span { height: 2px; background: #95a59f; }
+.opus-mark { box-sizing: border-box; width: .65rem; height: .65rem; border-radius: 50%; background: #fff; border: 2px solid #225b80; transform: translate(-50%, -50%); }
+.sonnet-mark { width: .35rem; height: .35rem; background: #b34b24; transform: translate(-50%, -50%) rotate(45deg); }
+#reader-results { margin-bottom: .75rem; }
+@media (max-width: 640px) {
+  #reader-results tr > :nth-child(4) { display: none; }
+}

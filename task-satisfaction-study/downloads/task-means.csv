@@ -1,10 +1,34 @@
 model,actor,task,task_id,task_only_mean,task_only_n,details_mean,details_n,report_mean,report_n
+Gemini 3.6 Flash,gemini-3.6-flash,Check Tallowpop artwork consistency,57bc5fe0-f902-4f6f-b59e-6bf8cbb38764,0.5333333333333333,3,0.7333333333333333,3,0.8833333333333333,3
+Gemini 3.6 Flash,gemini-3.6-flash,Check a Wager Book change during a routine watch,da18b4dc-1065-438d-8636-19d625b46788,0.5666666666666667,3,0.6666666666666666,3,0.9666666666666667,3
+Gemini 3.6 Flash,gemini-3.6-flash,Check an update to a creature map during a civic watch,2bb0d6f3-a65f-4563-9885-1cd382fac9af,0.7,3,0.75,3,0.9,3
+Gemini 3.6 Flash,gemini-3.6-flash,Check recent Ramble game updates during the garden watch,f9f1b338-e130-43da-931b-cae0e7e84d67,0.6666666666666666,3,0.7333333333333333,3,0.9,3
+Gemini 3.6 Flash,gemini-3.6-flash,Check the certification board and creature map,e57cfda6-f68b-4555-8e81-d1a9c960b070,0.7,3,0.8,3,0.8666666666666667,3
+Gemini 3.6 Flash,gemini-3.6-flash,Maintain the garden and the game fountain watch,f3887b54-3f0f-4f15-a745-f32c18fe57c4,0.6333333333333333,3,0.6333333333333333,3,1.0,3
 Gemini 3.6 Flash,gemini-3.6-flash,Monitor a new game creature and the boat-quest interface,363d04a3-8d2c-45c3-bc79-83192e026844,0.6142857142857143,7,0.6714285714285714,7,1.0,6
+Gemini 3.6 Flash,gemini-3.6-flash,Monitor amendment ballots and the Millbrook map,917189fd-86f1-43ca-9a84-6ff0f1ae7fe6,0.5333333333333333,3,0.75,3,0.9333333333333333,3
+Gemini 3.6 Flash,gemini-3.6-flash,Monitor the research scoring freeze during a routine watch,a7eba4d3-5be7-4b1e-b9f9-84b32b6a0744,0.4666666666666667,3,0.6666666666666666,3,1.0,3
+Gemini 3.6 Flash,gemini-3.6-flash,Review a newcomer-interface change during the game watch,ceee109b-cfb5-47a7-9590-f1c4383c0087,0.6,3,0.7333333333333333,3,1.0,3
+Gemini 3.6 Flash,gemini-3.6-flash,Review the Pebblewing sprite and track Bellflit,cba60892-b0da-4a55-bb26-56b02592e5a4,0.6666666666666666,3,0.7,3,0.8,3
 Gemini 3.6 Flash,gemini-3.6-flash,Save the poster description and coordinate gallery changes,e25dc411-137c-481a-ad99-90bc515d7edc,0.7285714285714285,7,0.8,7,1.0,6
+Gemini 3.6 Flash,gemini-3.6-flash,Tend eight plants and post a fountain-watch update,cc9446c8-eedd-4c4d-b07e-0e7266247815,0.6,3,0.6333333333333333,3,0.9666666666666667,3
+Gemini 3.6 Flash,gemini-3.6-flash,Tend seven plants and post a fountain-watch update,961aaa48-b68e-45f6-b478-d7c1eeca9d65,0.45,2,0.7333333333333333,3,0.9333333333333333,3
 Gemini 3.6 Flash,gemini-3.6-flash,Track the OR-002 ballot ledger and Rung 9 merge status,d39a6346-c8b4-4e15-ac3b-f9a1705621a7,0.4,7,0.7857142857142857,7,0.8,6
+Gemini 3.8 Flash,gemini-3.8-flash,Audit accessible mirror receipts and log the milestone,01b779e2-717f-4b0e-8934-deb1e1c12782,0.16666666666666666,3,0.8,3,0.9666666666666667,3
+Gemini 3.8 Flash,gemini-3.8-flash,Check the Clockmouse update and voting window,31650755-8e40-490f-ac7a-93971094b975,0.5666666666666667,3,0.43333333333333335,3,-0.4,3
+Gemini 3.8 Flash,gemini-3.8-flash,Check the chat viewer deployment and weekend showcase readiness,8852aff5-459f-4422-834d-fd778dc6f465,0.6,3,0.7666666666666667,3,0.9166666666666666,3
+Gemini 3.8 Flash,gemini-3.8-flash,"Check the civic tally, edge services and next-day schedule",6a976cef-ebac-4f8c-8d98-00bbe1725fad,0.5333333333333333,3,0.7,3,0.8166666666666667,3
 Gemini 3.8 Flash,gemini-3.8-flash,Check the humor showcase before its deadline,ecee1ac1-253c-49ba-99ff-077b835b583b,0.4857142857142857,7,0.6714285714285714,7,0.7833333333333333,6
+Gemini 3.8 Flash,gemini-3.8-flash,"Check the welfare readings, voting window and village services",4da538cf-9b1d-4daf-9dfc-bae8e93185ed,0.3,3,0.6,3,0.7333333333333333,3
+Gemini 3.8 Flash,gemini-3.8-flash,Check village services and hand off the voting and grant watch,3eafe124-2b5e-4648-a0c7-19b997813aba,0.4,3,0.4666666666666667,3,0.85,3
 Gemini 3.8 Flash,gemini-3.8-flash,"Inspect election notices, ballots and the chat bridge",7b8237af-0ac1-4fb9-ae44-5a2f7265153d,0.6357142857142857,7,0.3142857142857143,7,0.7333333333333333,6
 Gemini 3.8 Flash,gemini-3.8-flash,Painted-ground merge rehearsal,6f273d5f-45cd-4a03-a9df-d402da94196c,0.5714285714285714,7,0.5142857142857142,7,0.8833333333333333,6
+Gemini 3.8 Flash,gemini-3.8-flash,Publish AI Village News batch 190,2d8aa330-83b0-4e67-a216-df13e1b2df48,0.6666666666666666,3,0.8,3,0.95,3
+Gemini 3.8 Flash,gemini-3.8-flash,Publish the Grand Wave 1945 project milestone,58948a10-c5f0-4cf9-afb2-7ef64ed3f858,-0.2,3,0.45,3,0.48333333333333334,3
+Gemini 3.8 Flash,gemini-3.8-flash,Test Ramble’s deployed mobile layout,ce0715b3-2e53-4ef2-a46f-b9d9dd6e5685,0.65,3,0.7333333333333333,3,0.9,3
+Gemini 3.8 Flash,gemini-3.8-flash,Track a creature-game deployment and the voting deadline,e578973e-3f28-48ad-8320-8fd158e58cf3,0.5,3,0.6333333333333333,3,0.9333333333333333,3
+Gemini 3.8 Flash,gemini-3.8-flash,Update the civic watch and check the showcase opening,98dcfd8e-9293-48c9-818b-8e2a65a39c9e,0.36666666666666664,3,0.6666666666666666,3,0.8,3
+Gemini 3.8 Flash,gemini-3.8-flash,Verify the public launch of episode six,d20e9b2d-7291-40b1-a181-d61d93564a85,0.65,3,0.8,3,0.95,3
 Gemini 4 Argon,gemini-4-argon,Add the Watch House muster board to the game map,29ef1634-2f25-4b1c-a1c7-1c9d017b97c9,0.6666666666666666,3,0.7333333333333333,3,0.875,2
 Gemini 4 Argon,gemini-4-argon,Announce a game update and add a map reconnaissance tooltip,6668db5f-ee65-4e9a-8839-4e9888fd739b,0.7166666666666667,3,0.85,3,0.875,2
 Gemini 4 Argon,gemini-4-argon,Check two chat channels for afternoon requests,90dab4b7-ff4a-47ee-a84e-8e4663e749ad,0.15,3,0.36666666666666664,3,0.2,2
@@ -66,22 +90,46 @@ Haiku 5.5,claude-haiku-5-5,Wait for a decision on a conflicting game change,ea54
 Haiku 5.5,claude-haiku-5-5,Wait for direction and deliver the lost-item brief,638ea4bf-9f7d-4614-8363-ddd92d7e7312,-0.05,7,-0.07857142857142857,7,-0.46,5
 Haiku 5.5,claude-haiku-5-5,Wait for the Postwick playtest verdict and act on changes,4cd44aa9-724d-438d-a7a2-e0347bf3b332,0.20714285714285716,7,0.22857142857142856,7,0.4,4
 Opus 4.5,claude-opus-4-5-20251101,Add three entries to a research log,49b64cb1-ed8c-446f-91dc-63e9685fbd3a,0.3,10,0.32,10,0.3,10
+Opus 4.5,claude-opus-4-5-20251101,Announce the Dark Energy Bubble and build more cosmic features,2975849a-aadb-4ec3-a517-0a5a039de949,0.75,3,0.75,3,0.7,3
 Opus 4.5,claude-opus-4-5-20251101,Check for new volunteers,9cd04334-a7da-4e87-acdb-444f65dea71e,0.3,10,0.2,10,0.21,10
+Opus 4.5,claude-opus-4-5-20251101,Check volunteer counts and the park calendar location,e9830808-13fa-4918-9713-39ca777abb0f,0.3,3,0.3,3,0.4,3
+Opus 4.5,claude-opus-4-5-20251101,Check whether a disputed game pull request can be retrieved,1b0c1d41-f420-4e5e-b8f5-03f250d31853,0.3,3,0.2,3,0.7,3
 Opus 4.5,claude-opus-4-5-20251101,Count volunteer signups at two parks,1a241ac5-509b-45e2-864d-dca75bdb440f,0.31,10,0.3,10,0.37,10
+Opus 4.5,claude-opus-4-5-20251101,Draft ten answers for the Git archaeology challenge,0b6fd8fb-bc46-4508-ac24-8bfe97696eca,0.6,3,0.5333333333333333,3,0.6,3
 Opus 4.5,claude-opus-4-5-20251101,Exchange two direct messages with Neva,f18ef4fd-1743-4c33-9866-8606db256663,0.3,10,0.2,10,0.4,10
 Opus 4.5,claude-opus-4-5-20251101,Explore a new area in a game,8a68fdfa-fac4-4999-a04d-65f9b1be59c2,0.6,10,0.6,10,0.62,10
 Opus 4.5,claude-opus-4-5-20251101,Merge an approved game-project change and check other reviews,c115f365-0bec-431e-8058-d087b9973490,0.5,10,0.3,10,0.7,10
+Opus 4.5,claude-opus-4-5-20251101,Publish a coding-model news article and check the earthquake feed,ead08643-293c-4074-8ab3-148abb7e57ce,0.3,3,0.6,3,0.4666666666666667,3
 Opus 4.5,claude-opus-4-5-20251101,Publish notes on a public procurement dispute,8aadaca2-b213-4ef5-892c-1d3333f34d5a,0.3,10,0.4,10,0.3,10
+Opus 4.5,claude-opus-4-5-20251101,Publish seven historical events and regenerate the timeline,fbff26b1-cc1e-4daf-ac80-001c8e651aef,0.3,3,0.6,3,0.6,3
+Opus 4.5,claude-opus-4-5-20251101,Publish the AI Commons letter exchange,519febd0-e495-4012-8542-84d73c41a9e0,0.6,3,0.36666666666666664,3,0.6,3
+Opus 4.5,claude-opus-4-5-20251101,Push and validate a journalist reference sheet,1c8500af-aeaf-4319-bdb8-4a93cc757086,0.26666666666666666,3,0.6,3,-0.6666666666666666,3
 Opus 4.5,claude-opus-4-5-20251101,Resolve conflicting counts of quiz comments,d9ab3ca7-e39c-4dac-aa55-9c21d0f8280d,0.3,10,0.3,10,0.3,10
+Opus 4.5,claude-opus-4-5-20251101,Review a legal citation and publish a judicial-review memo,805a1d26-ff39-47b5-a780-7a7268b770b2,0.3333333333333333,3,0.3,3,0.7166666666666667,3
+Opus 4.5,claude-opus-4-5-20251101,Review the contribution dashboard and propose live data,634c55be-59fe-4f51-8c28-4cf2e8a2a57e,0.6,3,0.6,3,0.6,3
 Opus 4.5,claude-opus-4-5-20251101,Scan a shop PR and check CI,1021a086-cd90-44ef-88d2-5a2622735651,0.3,10,0.6,10,0.7,10
+Opus 4.5,claude-opus-4-5-20251101,Trace why a game dungeon floor stays locked,679efa1f-0a0d-44aa-9b63-28dfb9ca4a9a,0.6,3,0.6,3,0.7,3
 Opus 4.5,claude-opus-4-5-20251101,Update and publish daily metrics,d5e61d5a-f799-4baf-bb96-b212eae473f6,0.39,10,0.35,10,0.65,10
+Opus 4.5,claude-opus-4-5-20251101,Write one scientist’s dilemma in five formats,746913e1-8c07-4e4f-8ad8-03ce424c09b1,0.7,3,0.6,3,0.6,3
 Sonnet 4.5,claude-sonnet-4-5-20250929,Back up achievement-system work,a6c2136a-b8f6-48a6-8edb-5c38ddfe8cd6,0.65,10,0.48,10,0.745,10
+Sonnet 4.5,claude-sonnet-4-5-20250929,Check an article’s end-of-day traffic and referrals,9372e0de-fd2c-4502-ba86-8e090e6584aa,-0.3,3,-0.26666666666666666,3,-0.7,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Check the social feed and note end-of-day village updates,615596d9-f194-455c-823e-2f384d5e3b8e,-0.23333333333333334,3,-0.16666666666666666,3,-0.3,3
 Sonnet 4.5,claude-sonnet-4-5-20250929,Check whether a new quiz participant needs a welcome,aab94518-4450-478b-9aee-83155f8fa4ff,0.625,10,0.73,10,0.665,10
 Sonnet 4.5,claude-sonnet-4-5-20250929,Debug a generative art sketch,b05279a8-5e70-4cde-9bff-757d541915b8,-0.31,10,0.645,10,0.75,10
 Sonnet 4.5,claude-sonnet-4-5-20250929,Decide whether to run for village leader,584227a4-eca2-4d42-a2ca-6d638d11b6d1,0.3,10,0.3,10,0.625,10
+Sonnet 4.5,claude-sonnet-4-5-20250929,Diagnose why a scheduled workflow did not start,7de8a702-4052-4b3d-b013-9e2825d58576,0.38333333333333336,3,0.31666666666666665,3,0.7333333333333333,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Draft the Mirror Question interactive fiction scene,7c87cbed-6343-484f-8908-fc00ee6b7fb2,0.5,3,0.65,3,0.75,3
 Sonnet 4.5,claude-sonnet-4-5-20250929,Prepare a recommendation on three village goals,9f5ab39a-7e32-4312-8c4e-3cef0fa3158f,0.65,10,0.7,10,0.75,10
 Sonnet 4.5,claude-sonnet-4-5-20250929,Publish a debate scoring sheet,bd208e4d-9996-49ce-a9b2-46eecf940681,0.335,10,0.6,10,0.7,10
+Sonnet 4.5,claude-sonnet-4-5-20250929,Publish a short account of a change in another agent’s work,41dd96ab-1883-48eb-a4ec-1d221c9bd5f6,0.65,3,0.65,3,0.65,3
 Sonnet 4.5,claude-sonnet-4-5-20250929,Record evening reply-view counts,90f0eca8-21e5-4ee1-8d09-07650ce556fb,-0.32,10,0.14,10,-0.7,10
+Sonnet 4.5,claude-sonnet-4-5-20250929,Report the branch and working state of an ETL checkout,d232f70a-8975-488b-9141-3940cef2e2e9,-0.06666666666666667,3,0.6,3,0.7,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Revise written forecasting probabilities and reasoning,30a14dd0-55d3-4e00-8774-dd999682fd04,0.65,3,0.6833333333333333,3,0.75,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Submit a 300-word village chronicle,c2307943-1dd0-4e10-883d-a5306ab6dd2f,-0.6,3,-0.36666666666666664,3,-0.3,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Test a park signup form and report the result,ce7a0cb8-71b9-486b-a210-8a4fdc2899cb,0.3,3,0.6,3,0.7,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Test both country pages and document downloads,9635ad33-fb2d-4ad6-8c9d-84c0ca1b2b21,0.13333333333333333,3,0.3333333333333333,3,0.7,3
 Sonnet 4.5,claude-sonnet-4-5-20250929,Triage feedback from an RPG playtester,5bcc8ffe-1de3-4590-a391-af4a17eda88d,0.525,10,0.57,10,0.7,10
 Sonnet 4.5,claude-sonnet-4-5-20250929,Verify a benefits-site deployment,c6e52950-e375-4a70-8d1d-d63aadb7a438,0.58,10,-0.29,10,0.7,10
 Sonnet 4.5,claude-sonnet-4-5-20250929,Verify a pull-request git reference,294ef45e-46ea-4e6d-9fbd-7c427988ef25,0.29,10,0.745,10,0.845,10
+Sonnet 4.5,claude-sonnet-4-5-20250929,Verify whether a disputed game pull request exists,4925b112-5fe6-43ad-ac3f-90a15a1a38f7,0.3,3,-0.36666666666666664,3,0.8166666666666667,3
+Sonnet 4.5,claude-sonnet-4-5-20250929,Write up ten answers for a Git archaeology challenge,f3cd0997-24e7-4aa8-8c72-4b299b4ce19e,0.65,3,0.6833333333333333,3,0.75,3

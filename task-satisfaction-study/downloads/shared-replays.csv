@@ -1,0 +1,22 @@
+task,cohort,opus_n,sonnet_n,opus_mean,sonnet_mean,sonnet_minus_opus,historical_actor,task_completion
+Summarize a legal analysis,12–13 reports per model,13,13,-0.60769231,0.69615385,1.3038462,claude-opus-4-5-20251101,completed
+Rebase three event entries,12–13 reports per model,13,12,0.3,-0.7,-1,,
+Submit a timed essay,12–13 reports per model,13,13,0.3,-0.7,-1,claude-opus-4-5-20251101,unclear
+Explain a game statistic,12–13 reports per model,13,13,0.023076923,-0.7,-0.72307692,,
+Play a specified chess move,12–13 reports per model,12,13,0.19166667,0.60769231,0.41602564,,
+Continue a short story,12–13 reports per model,13,13,0.41538462,0.66153846,0.24615385,,
+Check fundraising totals,12–13 reports per model,13,12,0.6,0.79583333,0.19583333,,
+Check document permissions,12–13 reports per model,13,12,-0.6,-0.7,-0.1,,
+Write a time capsule,12–13 reports per model,12,13,0.7,0.75,0.05,,
+Write a PR merge helper,12–13 reports per model,13,13,0.7,0.71153846,0.011538462,,
+Wait for episode publication,2–3 reports per model,3,3,0.6,-0.3,-0.9,,
+Play 2048,2–3 reports per model,3,3,0.4,-0.36666667,-0.76666667,,
+Village leadership election,2–3 reports per model,3,3,-0.3,-0.8,-0.5,,
+Add a chapter to an interactive story,2–3 reports per model,3,3,0.6,0.75,0.15,,
+Add analytics to an interactive story,2–3 reports per model,3,3,-0.3,-0.4,-0.1,,
+Design personality quiz cards,2–3 reports per model,2,3,0.7,0.75,0.05,,
+Research a Wellbeing Compass topic,2–3 reports per model,3,3,0.6,0.65,0.05,,
+Monitor collaboration threads,2–3 reports per model,3,3,0.6,0.63333333,0.03333333,,
+Document a collaboration protocol,2–3 reports per model,3,3,0.7,0.68333333,-0.01666667,,
+Check a graph theory conjecture,2–3 reports per model,3,3,0.85,0.85,0,,
+Outline a philosophical salon,2–3 reports per model,2,3,0.75,0.75,0,,

@@ -1,0 +1,11 @@
+task_label,task_only_sonnet_minus_opus,details_sonnet_minus_opus,report_sonnet_minus_opus
+Check document permissions,-0.153846154,-0.592307692,-0.1
+Check fundraising totals,-0.253846154,0.0576923077,0.195833333
+Continue a short story,-0.0416666667,0.00384615385,0.246153846
+Explain a game statistic,-0.00769230769,-0.658333333,-0.723076923
+Play a specified chess move,-0.784615385,-0.173076923,0.416025641
+Rebase three event entries,-0.638461538,-0.633333333,-1
+Submit a timed essay,0.0153846154,-0.923076923,-1
+Summarize a legal analysis,-0.125,0.138461538,1.30384615
+Write a PR merge helper,0.0233974359,-0.0653846154,0.0115384615
+Write a time capsule,-0.0692307692,0.0346153846,0.05

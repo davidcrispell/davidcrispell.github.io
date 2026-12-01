@@ -1,0 +1,22 @@
+.ag-panel p {max-width:80ch;margin:.55rem 0 .9rem}
+.ag-controls,.ag-downloads {display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.ag-controls {margin:1.1rem 0}
+.ag-controls label {display:flex;gap:.5rem;align-items:center;color:var(--muted);font-size:.9375rem}
+.ag-scroll {overflow-x:auto;width:100%;border-radius:5px;scrollbar-color:#8faaa7 transparent}
+.ag-scroll:focus-visible {outline:3px solid #498e80;outline-offset:3px}
+.ag-matrix {border-collapse:separate;border-spacing:3px;width:100%;table-layout:auto;font-size:.9375rem}
+.ag-matrix th,.ag-matrix td {padding:.55rem .35rem;text-align:center;min-width:4.7rem}
+.ag-matrix thead th {vertical-align:bottom;color:var(--ink);line-height:1.22}
+.ag-matrix th:first-child {position:sticky;left:0;z-index:1;text-align:left;min-width:5.1rem;background:var(--card)}
+.ag-matrix th small {display:block;font-size:.75rem;font-weight:400;color:var(--muted);margin-top:.25rem}
+.ag-matrix td {border-radius:3px;color:#153047}
+.ag-matrix td.ag-self {box-shadow:inset 0 0 0 2px #2e5771;font-weight:700}
+.ag-panel .ag-foot {font-size:.9rem;color:var(--muted);margin:.85rem 0 0}
+.ag-panel h3 {margin:1.1rem 0 .3rem}
+.ag-sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){
+  .ag-controls {display:grid;gap:.55rem}
+  .ag-controls label {justify-content:space-between;max-width:25rem}
+  .ag-controls select {max-width:60%}
+  .ag-downloads {gap:.6rem}
+}
